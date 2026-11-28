@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-11-28",
   "files": [
     {
       "slug_id": 1830,
@@ -214,7 +214,7 @@
     {
       "slug_id": 1804,
       "year": 2026,
-      "records": 560,
+      "records": 619,
       "file": "data/buffalo/1804_2026.json"
     },
     {
@@ -250,7 +250,7 @@
     {
       "slug_id": 1907,
       "year": 2026,
-      "records": 4678,
+      "records": 4981,
       "file": "data/co_cattle_summary/1907_2026.json"
     },
     {
@@ -322,7 +322,7 @@
     {
       "slug_id": 3916,
       "year": 2026,
-      "records": 4289,
+      "records": 4356,
       "file": "data/four_state/3916_2026.json"
     },
     {
@@ -394,7 +394,7 @@
     {
       "slug_id": 1245,
       "year": 2026,
-      "records": 3213,
+      "records": 3296,
       "file": "data/joplin/1245_2026.json"
     },
     {
@@ -430,7 +430,7 @@
     {
       "slug_id": 1797,
       "year": 2026,
-      "records": 1714,
+      "records": 1750,
       "file": "data/joplin/1797_2026.json"
     },
     {
@@ -466,7 +466,7 @@
     {
       "slug_id": 1895,
       "year": 2026,
-      "records": 5413,
+      "records": 5611,
       "file": "data/ks_cattle_summary/1895_2026.json"
     },
     {
@@ -538,7 +538,7 @@
     {
       "slug_id": 1821,
       "year": 2026,
-      "records": 15962,
+      "records": 16423,
       "file": "data/mo_cattle_summary/1821_2026.json"
     },
     {
@@ -574,7 +574,7 @@
     {
       "slug_id": 1833,
       "year": 2026,
-      "records": 4287,
+      "records": 4404,
       "file": "data/mo_sheep_goat_summary/1833_2026.json"
     },
     {
@@ -646,7 +646,7 @@
     {
       "slug_id": 1913,
       "year": 2026,
-      "records": 4359,
+      "records": 4454,
       "file": "data/new_holland/1913_2026.json"
     },
     {
@@ -754,7 +754,7 @@
     {
       "slug_id": 1831,
       "year": 2026,
-      "records": 18634,
+      "records": 18880,
       "file": "data/ok_cattle_summary/1831_2026.json"
     },
     {
@@ -790,7 +790,7 @@
     {
       "slug_id": 1280,
       "year": 2026,
-      "records": 4478,
+      "records": 4599,
       "file": "data/okc_national/1280_2026.json"
     },
     {
@@ -826,7 +826,7 @@
     {
       "slug_id": 1823,
       "year": 2026,
-      "records": 1413,
+      "records": 1454,
       "file": "data/okc_national/1823_2026.json"
     },
     {
@@ -1096,7 +1096,7 @@
     {
       "slug_id": 1845,
       "year": 2026,
-      "records": 8877,
+      "records": 9258,
       "file": "data/swmo_cattle_summary/1845_2026.json"
     },
     {
@@ -1132,7 +1132,7 @@
     {
       "slug_id": 1832,
       "year": 2026,
-      "records": 6964,
+      "records": 7130,
       "file": "data/tulsa/1832_2026.json"
     },
     {
@@ -1204,7 +1204,7 @@
     {
       "slug_id": 1824,
       "year": 2026,
-      "records": 1294,
+      "records": 1320,
       "file": "data/woodward/1824_2026.json"
     },
     {
