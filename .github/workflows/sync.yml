@@ -2,8 +2,8 @@ name: Sync market data
 
 on:
   schedule:
-    # Fridays 6:00 PM UTC (noon-1pm Central) — after the week's sale reports post
-    - cron: "0 18 * * 5"
+    # 10:00 UTC (4 AM Central) Tuesday-Friday, so the Friday morning advisor sees Thursday's sales
+    - cron: "0 10 * * 2-5"
   workflow_dispatch:
     inputs:
       mode:
