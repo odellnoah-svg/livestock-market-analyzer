@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "files": [
     {
       "slug_id": 1830,
@@ -1096,7 +1096,7 @@
     {
       "slug_id": 1845,
       "year": 2026,
-      "records": 9952,
+      "records": 10025,
       "file": "data/swmo_cattle_summary/1845_2026.json"
     },
     {
